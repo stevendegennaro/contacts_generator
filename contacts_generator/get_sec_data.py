@@ -1,7 +1,8 @@
 import requests
 import json
 
-
+with open('sec_api_key.txt') as f:
+    API_KEY = f.readline()
 
 def get_companies_by_exchange(exchange):
     url = f'https://api.sec-api.io/mapping/exchange/{exchange}'
