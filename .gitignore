@@ -1,5 +1,5 @@
 data/Contacts/
-__pycache__/
+*__pycache__*
 weights/
 tfweights/companies_RNN_128.history
 tfweights/companies_RNN_128.history.11.history
@@ -9,3 +9,4 @@ tfweights/companies_RNN_128.keras.11.keras
 tfweights/generated_names.txt
 tfweights/num_possibles.txt
 tfweights/set_dict.json
+*.DS_Store
